@@ -42,7 +42,7 @@ async def onboard_user(db: AsyncSession, request: UserOnboardingRequest, *, toda
     user = User(
         email=request.email,
         hashed_password=hash_password(request.password),
-        full_name=request.full_name,
+        full_name=request.full_name, 
     )
 
     user.profile = UserProfile(
